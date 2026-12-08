@@ -12,9 +12,11 @@ keeps services observable and deployable safely.
 **Self-hosted observability platform** — OpenSearch + Dashboards + Data Prepper,
 plus a custom Python search UI that turns raw telemetry into support-friendly
 answers: customer journeys with auto-generated failure reasons, log explorer,
-trace waterfalls with plain-English verdicts.
+trace waterfalls with plain-English verdicts. Includes
+[`examples/mini-observability-stack`](https://github.com/temax3333-lang/Open-search-Platform/tree/main/examples/mini-observability-stack) —
+a self-contained `docker compose up` demo of the same idea anyone can run.
 
-`python` `opensearch` `distributed-tracing` `devops` `sre`
+`python` `opensearch` `distributed-tracing` `devops` `sre` `docker`
 
 ### 🤖 [ai-automation-portfolio](https://github.com/temax3333-lang/ai-automation-portfolio)
 **LLM-driven alerting pipeline** — Make.com + Groq + WhatsApp: scans forex
@@ -22,13 +24,6 @@ markets hourly, evaluates Smart Money Concepts setups via LLM, dedupes through
 Google Sheets, alerts only on high-confidence signals. Includes video demos.
 
 `make-com` `groq` `llm` `automation` `api-integration`
-
-### 📦 [mini-observability-stack](https://github.com/temax3333-lang/mini-observability-stack)
-**Self-contained observability demo** — single `docker compose up` brings up
-OpenSearch + a zero-dependency Python ingest/search API + web UI with trace
-views. The "explain it simply" companion to the production platform above.
-
-`python` `opensearch` `docker` `logging` `devops`
 
 ### 🚀 [ci-cd-blueprints](https://github.com/temax3333-lang/ci-cd-blueprints)
 **Two production CD patterns** — GitOps (GitLab CI → Argo CD, maintenance
