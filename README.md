@@ -23,6 +23,13 @@ Google Sheets, alerts only on high-confidence signals. Includes video demos.
 
 `make-com` `groq` `llm` `automation` `api-integration`
 
+### 📦 [mini-observability-stack](https://github.com/temax3333-lang/mini-observability-stack)
+**Self-contained observability demo** — single `docker compose up` brings up
+OpenSearch + a zero-dependency Python ingest/search API + web UI with trace
+views. The "explain it simply" companion to the production platform above.
+
+`python` `opensearch` `docker` `logging` `devops`
+
 ### 🚀 [ci-cd-blueprints](https://github.com/temax3333-lang/ci-cd-blueprints)
 **Two production CD patterns** — GitOps (GitLab CI → Argo CD, maintenance
 windows, manual prod approval, auto-rollback) and Harbor polling CD (health
